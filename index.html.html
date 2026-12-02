@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zaini ki Recipe | Premium frozen samosa, fries & nuggets</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--c1:#2b2d30;--c2:#222427;--c3:#191a1c;--on:#ece8e0;--mut:#a5a39d;--brass:#c9a24a;--line:rgba(236,232,224,.16);color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px;background:var(--c1)}
+body{margin:0;background:var(--c1);color:var(--on);font-family:'Manrope',system-ui,sans-serif;line-height:1.65;position:relative}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.16;mix-blend-mode:overlay;
+background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;margin:0;line-height:1.02}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:40;background:rgba(25,26,28,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:66px}
+.logo{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-style:italic;font-weight:700;letter-spacing:.01em}
+nav a{color:var(--on);text-decoration:none;font-weight:600;font-size:14px;margin-left:26px;opacity:.85}
+.hero{padding:84px 0 92px;background:radial-gradient(ellipse at 75% 40%,#3a3d41,var(--c1) 65%)}
+.hero .w{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(48px,7.4vw,96px);font-weight:700;letter-spacing:-.015em}
+.hero p{max-width:42ch;color:var(--mut);font-size:19px;margin:24px 0 32px}
+.btn{display:inline-block;background:transparent;color:var(--on);border:1px solid var(--brass);padding:15px 30px;font-weight:800;text-decoration:none;font-size:14px;letter-spacing:.04em}
+.btn.g{background:var(--brass);color:#1b1a17}
+.plate{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 30%,#4a4d52,#26282b 70%);border:1px solid var(--brass);box-shadow:0 0 0 12px rgba(201,162,74,.08),0 50px 90px -30px #000;display:grid;place-items:center}
+.plate svg{width:86%}
+.trust{border-block:1px solid var(--line);background:var(--c3);padding:22px 0}
+.trust .w{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between;font-weight:600;font-size:14px;color:var(--mut)}
+.prod{background:var(--c2)}.prod:nth-of-type(even){background:var(--c1)}
+.prod .w{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-block:88px}
+.prod:nth-of-type(even) .art{order:2}
+.art{aspect-ratio:1.1;background:radial-gradient(ellipse at 50% 40%,#45484d,#1f2022);border:1px solid var(--line);outline:1px solid var(--brass);outline-offset:-12px;display:grid;place-items:center;overflow:hidden}
+.art svg{width:78%}.art img{width:100%;height:100%;object-fit:cover}
+.prod h2{font-size:clamp(42px,6vw,72px);font-weight:700}.prod p{max-width:42ch;color:var(--mut);margin:16px 0}
+.meta{font-weight:600;font-size:14px;color:var(--brass);margin-bottom:26px}
+.price{font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;margin-right:24px}
+section.s{padding:88px 0}.s h2{font-size:clamp(38px,5.5vw,60px);font-weight:700}.sub{color:var(--mut);max-width:52ch;margin:12px 0 36px}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border:1px solid var(--line)}
+.pillars div{padding:30px;border-right:1px solid var(--line)}.pillars h3{font-size:30px;font-weight:700;margin-bottom:10px;color:var(--brass)}.pillars p{margin:0;color:var(--mut);font-size:16px}
+.dial{background:var(--c3);border:1px solid var(--line);padding:36px}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.seg button{background:none;border:1px solid var(--line);padding:10px 22px;font-weight:600}
+.seg button[aria-pressed="true"]{background:var(--brass);border-color:var(--brass);color:#1b1a17}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));border-block:1px solid var(--line);margin:24px 0}
+.out div{padding:20px 0}.out strong{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:52px;font-weight:700;line-height:1;color:var(--brass)}.out small{color:var(--mut)}
+#clock{font-family:'Cormorant Garamond',Georgia,serif;font-size:68px;font-weight:700}#msg{color:var(--mut);min-height:1.6em;margin:8px 0 0}
+.row{display:flex;align-items:center;gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}.row .info{flex:1}.row b{font-size:19px}.row small{color:var(--mut);display:block}
+.step{display:flex;align-items:center;gap:12px}.step button{width:40px;height:40px;border:1px solid var(--brass);background:none;font-size:20px}.step output{min-width:24px;text-align:center;font-weight:800}
+.total{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;margin-top:28px}.total strong{font-family:'Cormorant Garamond',Georgia,serif;font-size:48px;font-weight:700;color:var(--brass)}
+.wa[aria-disabled="true"]{opacity:.35;pointer-events:none}
+footer{background:var(--c3);border-top:1px solid var(--brass);padding:56px 0;text-align:center}footer .logo{font-size:36px}footer p{color:var(--mut);font-size:14px;max-width:60ch;margin:10px auto 0}
+@media(max-width:780px){.hero .w,.prod .w{grid-template-columns:1fr}.prod:nth-of-type(even) .art{order:0}.plate{max-width:380px;margin:auto}nav a:not(.keep){display:none}.pillars div{border-right:0;border-bottom:1px solid var(--line)}}
+</style></head><body>
+<nav><div class="w"><span class="logo">Zaini ki Recipe</span><div><a href="#range">Collection</a><a href="#standard">Our standard</a><a href="#heat">Heating guide</a><a class="keep" href="#order">Order</a></div></div></nav>
+
+<header class="hero"><div class="w">
+<div><h1>Restaurant-quality comfort, straight from your freezer.</h1>
+<p>Premium samosas, fries and nuggets. Carefully made, quickly frozen and ready in minutes.</p>
+<a class="btn g" href="#order">Order now</a> &nbsp; <a class="btn" href="#range">View collection</a></div>
+<div class="plate" aria-hidden="true">
+<svg viewBox="0 0 400 400"><defs><linearGradient id="gs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2c066"/><stop offset="1" stop-color="#b9731f"/></linearGradient><filter id="sh"><feDropShadow dx="0" dy="8" stdDeviation="7" flood-opacity=".5"/></filter></defs>
+<g filter="url(#sh)"><path d="M120 70 L250 280 L20 280Z" transform="translate(40 20) scale(.8)" fill="url(#gs)" stroke="#9a5d14" stroke-width="4" stroke-linejoin="round"/>
+<g fill="#e8a63a" stroke="#9a5d14" stroke-width="3"><circle cx="270" cy="270" r="40"/><circle cx="320" cy="215" r="34"/><circle cx="215" cy="330" r="32"/></g>
+<g fill="#f0c04a" stroke="#c28a1e" stroke-width="2"><rect x="130" y="290" width="14" height="70" rx="3" transform="rotate(-20 137 325)"/><rect x="152" y="290" width="14" height="76" rx="3" transform="rotate(-8 159 328)"/><rect x="175" y="288" width="14" height="78" rx="3" transform="rotate(6 182 327)"/></g></g></svg></div>
+</div></header>
+<div class="trust"><div class="w"><span>Flash frozen</span><span>Hygienically packed</span><span>No defrosting needed</span><span>Made for homes and gatherings</span></div></div>
+
+<div id="range"></div>
+
+<section class="s" id="standard" style="background:var(--c3)"><div class="w"><h2>The Zaini standard</h2><p class="sub">Three promises we hold ourselves to with every pack.</p>
+<div class="pillars"><div><h3>Selected ingredients</h3><p>Fresh potatoes, quality chicken and balanced spices, chosen for flavor first.</p></div><div><h3>Made with care</h3><p>Home-style recipes, shaped and prepared in small, careful batches.</p></div><div><h3>Ready in minutes</h3><p>Cook straight from frozen in an air fryer, oven or pan. No waiting, no mess.</p></div></div></div></section>
+
+<section class="s" id="heat"><div class="w"><h2>Heating guide</h2><p class="sub">Choose your item and method for the right temperature, time and a built-in timer.</p>
+<div class="dial"><div class="seg" id="segItem" role="group" aria-label="Item"></div><div class="seg" id="segWay" role="group" aria-label="Method"></div>
+<div class="out"><div><strong id="oT"></strong><small>temperature</small></div><div><strong id="oM"></strong><small>cooking time</small></div><div><strong>No</strong><small>defrosting needed</small></div></div>
+<div id="clock"></div><button class="btn g" id="go">Start timer</button><p id="msg" role="status"></p></div></div></section>
+
+<section class="s" id="order" style="padding-top:0"><div class="w"><h2>Build your order</h2><p class="sub">Choose your quantities and send the order on WhatsApp.</p>
+<div id="cart"></div><div class="total"><div>Total <strong id="sum">Rs 0</strong></div><a class="btn g wa" id="wa" href="#" target="_blank" rel="noopener" aria-disabled="true">Send order on WhatsApp</a></div></div></section>
+<footer><span class="logo">Zaini ki Recipe</span><p>Premium frozen foods. Prices shown are samples.</p></footer>
+
+<script>
+const ART={
+samosa:'<svg viewBox="0 0 300 260"><defs><linearGradient id="a1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4c56e"/><stop offset=".6" stop-color="#d9902c"/><stop offset="1" stop-color="#a8641a"/></linearGradient></defs><ellipse cx="150" cy="238" rx="120" ry="12" fill="#000" opacity=".4"/><path d="M150 20 L275 225 L25 225Z" fill="url(#a1)" stroke="#8a520f" stroke-width="3" stroke-linejoin="round"/><path d="M150 20 L275 225" fill="none" stroke="#fbe2a6" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/><path d="M60 205 Q150 150 240 205" fill="none" stroke="#8a520f" stroke-width="2" opacity=".5"/><g fill="#fff" opacity=".18"><circle cx="130" cy="140" r="4"/><circle cx="160" cy="170" r="3"/><circle cx="110" cy="190" r="4"/><circle cx="180" cy="120" r="3"/></g></svg>',
+fries:'<svg viewBox="0 0 300 260"><ellipse cx="150" cy="242" rx="100" ry="10" fill="#000" opacity=".4"/><g fill="#f3c24f" stroke="#c28a1e" stroke-width="2"><rect x="85" y="40" width="20" height="130" rx="4" transform="rotate(-14 95 105)"/><rect x="112" y="25" width="20" height="140" rx="4" transform="rotate(-6 122 95)"/><rect x="140" y="18" width="20" height="150" rx="4"/><rect x="168" y="25" width="20" height="140" rx="4" transform="rotate(7 178 95)"/><rect x="195" y="40" width="20" height="130" rx="4" transform="rotate(15 205 105)"/></g><path d="M70 150 H230 L215 238 H85Z" fill="#b4432b"/><path d="M70 150 H230 L226 172 H74Z" fill="#8f3320"/><circle cx="150" cy="200" r="18" fill="#f4efe6"/></svg>',
+nuggets:'<svg viewBox="0 0 300 260"><defs><radialGradient id="n1" cx=".35" cy=".3"><stop offset="0" stop-color="#f3c56a"/><stop offset="1" stop-color="#b8741f"/></radialGradient></defs><ellipse cx="150" cy="240" rx="115" ry="11" fill="#000" opacity=".4"/><g fill="url(#n1)" stroke="#8a520f" stroke-width="3"><path d="M50 150 Q40 100 95 95 Q140 90 150 130 Q160 175 110 185 Q60 195 50 150Z"/><path d="M150 120 Q150 70 205 70 Q255 75 250 125 Q245 170 195 170 Q150 170 150 120Z"/><path d="M110 200 Q100 175 150 172 Q200 170 205 205 Q205 232 155 232 Q115 232 110 200Z"/></g><g fill="#8a520f" opacity=".25"><circle cx="90" cy="130" r="3"/><circle cx="120" cy="150" r="3"/><circle cx="200" cy="105" r="3"/><circle cx="225" cy="135" r="3"/><circle cx="150" cy="205" r="3"/></g></svg>'};
+const items=[
+{id:'samosa',n:'Samosa',tag:'Spiced potato, 12 pieces',price:650,desc:'Thin, flaky pastry filled with spiced potato. Folded in the home style and frozen at peak freshness.',how:{air:[180,10],oven:[200,18],fry:[170,5]}},
+{id:'fries',n:'Fries',tag:'Crinkle cut, 1 kg',price:480,desc:'Golden and crisp outside, soft inside. Finish with salt or chaat masala and serve hot.',how:{air:[200,12],oven:[220,20],fry:[180,4]}},
+{id:'nuggets',n:'Nuggets',tag:'Chicken, 20 pieces',price:850,desc:'Juicy chicken inside a crunchy golden coating. Perfect on their own or with your favorite dip.',how:{air:[190,10],oven:[200,16],fry:[175,4]}}];
+const ways={air:'Air fryer',oven:'Oven',fry:'Deep fry'};
+let cur=items[0],way='air',t=null,left=0,qty={samosa:0,fries:0,nuggets:0};
+const $=id=>document.getElementById(id);
+const rng=$('range');
+items.slice().reverse().forEach(i=>{const s=document.createElement('section');s.className='prod';
+s.innerHTML=`<div class="w"><div class="art">${ART[i.id]}</div><div><h2>${i.n}</h2><p>${i.desc}</p><div class="meta">${i.tag}</div><span class="price">Rs ${i.price}</span><button class="btn g">Add to order</button></div></div>`;
+s.querySelector('button').onclick=()=>{qty[i.id]++;sync();$('order').scrollIntoView()};rng.after(s)});
+rng.remove();
+function seg(box,arr,get,set){box.innerHTML='';arr.forEach(([k,l])=>{const b=document.createElement('button');b.textContent=l;b.setAttribute('aria-pressed',get()===k);b.onclick=()=>{set(k);render()};box.appendChild(b)})}
+const mmss=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+function stop(){clearInterval(t);t=null}
+function render(){seg($('segItem'),items.map(i=>[i.id,i.n]),()=>cur.id,k=>cur=items.find(i=>i.id===k));seg($('segWay'),Object.entries(ways),()=>way,k=>way=k);
+const[T,M]=cur.how[way];$('oT').textContent=T+'°C';$('oM').textContent=M+' min';stop();left=M*60;$('clock').textContent=mmss(left);$('go').textContent='Start timer';$('msg').textContent=''}
+$('go').onclick=()=>{if(t){stop();$('go').textContent='Resume timer';return}if(left<=0){render();return}
+$('go').textContent='Pause';$('msg').textContent='Cook straight from frozen. Turn once halfway through.';
+t=setInterval(()=>{left--;$('clock').textContent=mmss(left);if(left<=0){stop();$('go').textContent='Restart';$('msg').textContent='Ready. Serve hot.'}},1000)};
+const cart=$('cart'),outs={};
+items.forEach(i=>{const r=document.createElement('div');r.className='row';
+r.innerHTML=`<span class="info"><b>${i.n}</b><small>${i.tag}, Rs ${i.price}</small></span><span class="step"><button aria-label="Decrease ${i.n}">−</button><output aria-live="polite">0</output><button aria-label="Increase ${i.n}">+</button></span>`;
+const[m,p]=r.querySelectorAll('button');outs[i.id]=r.querySelector('output');
+m.onclick=()=>{qty[i.id]=Math.max(0,qty[i.id]-1);sync()};p.onclick=()=>{qty[i.id]++;sync()};cart.appendChild(r)});
+function sync(){items.forEach(i=>outs[i.id].textContent=qty[i.id]);const tot=items.reduce((s,i)=>s+qty[i.id]*i.price,0);$('sum').textContent='Rs '+tot.toLocaleString('en-US');
+const lines=items.filter(i=>qty[i.id]).map(i=>`${qty[i.id]} x ${i.n} (${i.tag})`);
+$('wa').href='https://wa.me/?text='+encodeURIComponent('Hello! I would like to order from Zaini ki Recipe:\n'+lines.join('\n')+'\nTotal: Rs '+tot);$('wa').setAttribute('aria-disabled',tot===0)}
+sync();render();
+</script></body></html>
